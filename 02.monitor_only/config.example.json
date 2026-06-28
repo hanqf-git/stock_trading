@@ -1,0 +1,16 @@
+{
+  "provider": "mock",
+  "poll_interval_sec": 3,
+  "watchlist": [
+    {
+      "symbol": "AAPL",
+      "lower": 120,
+      "upper": 180
+    },
+    {
+      "symbol": "TSLA",
+      "lower": 150,
+      "upper": 260
+    }
+  ]
+}
